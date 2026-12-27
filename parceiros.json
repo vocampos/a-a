@@ -1,0 +1,69 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-26T21:50:00-03:00",
+  "moeda": "BRL",
+  "parceria": {
+    "url_envio": "https://script.google.com/macros/s/SEU_CODIGO/exec",
+    "termos": "https://exemplo.com.br/termos-parceiros"
+  },
+  "aviso_afiliado": "Alguns links são de afiliados: o app recebe uma comissão, sem custo a mais para você. A compra é feita com a loja.",
+  "categorias": [
+    { "id": "equipamentos", "nome": "Equipamentos" },
+    { "id": "racao", "nome": "Ração" },
+    { "id": "peixes", "nome": "Peixes" }
+  ],
+  "lojas": [
+    {
+      "id": "loja-1",
+      "ativo": true,
+      "destaque": true,
+      "verificado": true,
+      "nome": "Loja Exemplo 1",
+      "tipo": "loja_fisica",
+      "categorias": ["equipamentos", "racao"],
+      "descricao": "Texto que a loja escreveu no cadastro.",
+      "logo": "https://exemplo.com.br/img/loja-1-logo.png",
+      "foto": "https://exemplo.com.br/img/loja-1-foto.jpg",
+      "cidade": "Sua Cidade",
+      "uf": "SP",
+      "endereco": "Rua Exemplo, 100",
+      "horario": "Segunda a sábado, 9:00 às 18:00",
+      "atende_brasil": false,
+      "whatsapp": "5500000000000",
+      "instagram": "lojaexemplo1",
+      "site": "https://exemplo.com.br/loja-1",
+      "cupom": {
+        "codigo": "PEIXE10",
+        "texto": "10% de desconto para quem usa o app",
+        "valido_ate": "2027-01-31"
+      }
+    }
+  ],
+  "produtos": [
+    {
+      "id": "aquecedor-termostato",
+      "ativo": true,
+      "nome": "Aquecedor com termostato",
+      "categoria": "equipamentos",
+      "foto": "https://exemplo.com.br/img/aquecedor-termostato.jpg",
+      "indicacao": { "regra": "potencia_w" },
+      "variacoes": [
+        {
+          "id": "100w",
+          "rotulo": "100 W",
+          "medidas": { "potencia_w": 100 },
+          "ofertas": [
+            {
+              "loja_id": "loja-1",
+              "preco": 89.9,
+              "frete": 0,
+              "retirada": false,
+              "link": "https://exemplo.com.br/loja-1/produto",
+              "afiliado": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
