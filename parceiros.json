@@ -3,8 +3,8 @@
   "atualizado_em": "2026-12-26T21:50:00-03:00",
   "moeda": "BRL",
   "parceria": {
-    "url_envio": "https://script.google.com/macros/s/SEU_CODIGO/exec",
-    "termos": "https://exemplo.com.br/termos-parceiros"
+    "url_envio": "https://script.google.com/macros/s/AKfycbz-L7PvZ8CzEuFVfHsxWrpl43LU0uQmj2dVTToIym8p2Wlal63JLhqiZnKtpKRmo8ii/exec",
+    "termos": null
   },
   "aviso_afiliado": "Alguns links são de afiliados: o app recebe uma comissão, sem custo a mais para você. A compra é feita com a loja.",
   "categorias": [
@@ -15,7 +15,7 @@
   "lojas": [
     {
       "id": "loja-1",
-      "ativo": true,
+      "ativo": false,
       "destaque": true,
       "verificado": true,
       "nome": "Loja Exemplo 1",
@@ -42,7 +42,7 @@
   "produtos": [
     {
       "id": "aquecedor-termostato",
-      "ativo": true,
+      "ativo": false,
       "nome": "Aquecedor com termostato",
       "categoria": "equipamentos",
       "foto": "https://exemplo.com.br/img/aquecedor-termostato.jpg",
